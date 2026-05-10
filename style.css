@@ -1,0 +1,107 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+:root{
+  --primary:#4f46e5;
+  --secondary:#0f172a;
+  --light:#f8fafc;
+}
+
+body{
+  background:#f1f5f9;
+}
+
+.custom-nav{
+  background:var(--secondary);
+}
+
+.nav-link{
+  transition:0.3s;
+}
+
+.nav-link:hover{
+  color:#38bdf8 !important;
+}
+
+.hero-section{
+  height:100vh;
+  background:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+  url('https://picsum.photos/1600/900');
+  background-size:cover;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  color:white;
+  text-align:center;
+}
+
+.custom-btn{
+  background:var(--primary);
+  color:white;
+  border:none;
+  padding:12px 25px;
+  transition:0.4s;
+}
+
+.custom-btn:hover{
+  transform:translateY(-5px);
+  background:#4338ca;
+  color:white;
+}
+
+.custom-card{
+  transition:0.4s;
+}
+
+.custom-card:hover{
+  transform:translateY(-10px);
+}
+
+.footer{
+  background:var(--secondary);
+  color:white;
+}
+
+.form-bg{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:linear-gradient(to right,#4f46e5,#06b6d4);
+}
+
+.form-box{
+  width:100%;
+  max-width:400px;
+  background:white;
+  padding:30px;
+  border-radius:15px;
+  animation:fadeIn 1s;
+}
+
+.toggle-password{
+  position:absolute;
+  right:15px;
+  top:10px;
+  cursor:pointer;
+}
+
+@keyframes fadeIn{
+  from{
+    opacity:0;
+    transform:translateY(30px);
+  }
+
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
